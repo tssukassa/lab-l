@@ -1,0 +1,20 @@
+@baseUrl = http://localhost:54841/todos
+
+### GET all
+GET {{baseUrl}}/
+Accept: application/json
+
+
+
+
+### PUT – mark as completed (use the id the POST returned)
+PUT {{baseUrl}}/3
+Content-Type: application/json
+
+{"id": "3","title": "First Task", "deadline": "2030-01-01", "completed": true, "archived": false}
+
+### PUT – mark as archived
+PUT {{baseUrl}}/3
+Content-Type: application/json
+
+{"id": "3","title": "First Task", "deadline": "2030-01-01", "completed": true, "archived": true}
